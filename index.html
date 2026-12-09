@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en" dir="auto">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <meta name="generator" content="Eleventy">
+  <meta name="robots" content="index, follow">
+  <title>Hsuan-Yu Chou</title>
+  <link rel="canonical" href="https://hsuanyuchou.net/">
+  <link rel="stylesheet" href="./css/site.css">
+  <link rel="icon" href="./favicon.ico">
+  <link rel="icon" type="image/png" sizes="16x16" href="./favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32x32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png">
+  <link rel="manifest" href="./site.webmanifest">
+  <meta name="theme-color" content="#2e2e33">
+  <meta property="og:title" content="Hsuan-Yu Chou">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://hsuanyuchou.net/">
+  <meta name="twitter:card" content="summary">
+  <noscript>
+    <style>
+        .top-link {
+            display: none;
+        }
+
+    </style>
+    <style>
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --theme: rgb(29, 30, 32);
+                --entry: rgb(46, 46, 51);
+                --primary: rgb(218, 218, 219);
+                --secondary: rgb(155, 156, 157);
+                --tertiary: rgb(65, 66, 68);
+                --content: rgb(196, 196, 197);
+                --code-block-bg: rgb(46, 46, 51);
+                --code-bg: rgb(55, 56, 62);
+                --border: rgb(51, 51, 51);
+            }
+
+            .list {
+                background: var(--theme);
+            }
+
+            .list:not(.dark)::-webkit-scrollbar-track {
+                background: 0 0;
+            }
+
+            .list:not(.dark)::-webkit-scrollbar-thumb {
+                border-color: var(--theme);
+            }
+        }
+
+    </style>
+</noscript>
+
+</head>
+<body class="list" id="top">
+  <main class="main"><div class="profile">
+    <div class="profile_inner">
+        <img draggable="false" src="./picture.jpeg" alt="Hsuan-Yu Chou&#39;s profile picture" title="Hsuan-Yu Chou&#39;s profile picture"
+            height="150" width="150" />
+        <h1>Hsuan-Yu Chou</h1>
+        <p class="interests">My interests span Internet measurement, algorithmic auditing, and digital governance.</p>
+
+        <div class="buttons">
+            <a class="button" href="./cv.pdf" rel="noopener" title="CV">
+                <span class="button-inner">
+                    CV
+                </span>
+            </a>
+            <a class="button" href="mailto:hchoucode@gmail.com" rel="noopener" title="Email">
+                <span class="button-inner">
+                    Email
+                </span>
+            </a>
+            <a class="button" href="https://bsky.app/profile/hsuanyuchou.net" rel="noopener" title="Bluesky">
+                <span class="button-inner">
+                    Bluesky&nbsp;
+                    <svg fill="none" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round"
+                        stroke-linejoin="round" stroke-width="2.5" viewBox="0 0 24 24" height="14" width="14">
+                        <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"></path>
+                        <path d="M15 3h6v6"></path>
+                        <path d="M10 14L21 3"></path>
+                    </svg>
+                </span>
+            </a>
+        </div>
+    </div>
+</div>
+</main>
+  <footer class="footer">
+    <span>&copy; 2026 Hsuan-Yu Chou</span> ·
+    <span>
+        Made with <a href="https://www.11ty.dev/" rel="noopener noreferrer" target="_blank">11ty</a> &amp;
+        <a href="https://github.com/pmichaillat/hugo-website/" rel="noopener" target="_blank">hugo-website</a>.
+    </span>
+</footer>
+<a href="#top" aria-label="go to top" title="Go to Top (Alt + G)" class="top-link" id="top-link" accesskey="g">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 6" fill="currentColor">
+        <path d="M12 6H0l6-6z" />
+    </svg>
+</a>
+
+<script>
+    const topLink = document.getElementById("top-link");
+    topLink.addEventListener("click", event => {
+        event.preventDefault();
+        const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        document.getElementById("top").scrollIntoView({
+            behavior: reducedMotion ? "instant" : "smooth"
+        });
+    });
+
+    function updateTopLink() {
+        const visible = window.scrollY > 800;
+        topLink.style.visibility = visible ? "visible" : "hidden";
+        topLink.style.opacity = visible ? "1" : "0";
+    }
+    window.addEventListener("scroll", updateTopLink);
+    updateTopLink();
+</script>
+
+</body>
+</html>
